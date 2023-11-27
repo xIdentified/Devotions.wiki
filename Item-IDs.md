@@ -1,4 +1,4 @@
-Here is how you can format vanilla items and items from other plugins in `rituals.yml`.
+Here is how you can format vanilla items and items from other plugins in `rituals.yml`. Custom items aren't supported for offerings yet, but are planned.
 
 **Vanilla Items**
 ```
