@@ -7,4 +7,4 @@ In Devotions, players can receive blessings or curses based on their favor with 
       - "BLINDNESS,1,60"  # Blindness 60 seconds
       - "WEAKNESS,1,600"  # Weakness I for 600 seconds
 
-See the page about Favor for setting threshold values.
+See the page about the [Favor System](https://github.com/xIdentified/Devotions/wiki/Favor-System) for setting threshold values.
