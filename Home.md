@@ -3,6 +3,8 @@ Devotions is a Minecraft plugin that adds a highly customizeable deity worship s
 
 Be sure to join my [Discord server](https://discord.com/invite/yRrbBjfbXp) or [Open an issue](https://github.com/xIdentified/Devotions/issues/new) for support.
 
+[![Example Use](https://img.youtube.com/vi/X8MuVRko8FI/0.jpg)](https://www.youtube.com/watch?v=X8MuVRko8FI)
+
 ## Features
 - **Deity Selection**: Players can choose a deity to worship from a list of available deities, each with unique lore and details.
 - **Rituals and Offerings**: Engage in rituals and make offerings to gain favor or avoid the wrath of your chosen deity.
