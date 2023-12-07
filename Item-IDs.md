@@ -8,10 +8,11 @@ Here is how you can format vanilla items and items from other plugins in `ritual
 ```
 
 **MMOItems** (Work in progress, not supported yet)
+Use the `MMOITEM` type. The format for MMOItem id is: `<ITEM-TYPE>_<ITEM-ID>`
 ```
     item:
       type: "MMOITEM"
-      id: "BAPHOMETS_DAGGER"
+      id: "DAGGER_BAPHOMETS_DAGGER"
 ```
 
 **ItemsAdder** (Planned, haven't started)
