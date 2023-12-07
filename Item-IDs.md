@@ -7,7 +7,7 @@ Here is how you can format vanilla items and items from other plugins in `ritual
       id: "IRON_SWORD"
 ```
 
-**MMOItems** (Work in progress, not supported yet)
+**MMOItems** (Work in progress, not supported yet)<nl>
 Use the `MMOITEM` type. The format for MMOItem id is: `<ITEM-TYPE>_<ITEM-ID>`
 ```
     item:
