@@ -46,7 +46,23 @@ Currently, the 3 objective types are PURIFICATION, MEDITATION, and GATHERING. Pu
 ```
 
 # Ritual Objectives
-init
+These are the current ritual objectives, more may be added over time. </br>
+
+**Gathering**: This objective requires players to collect specific items and bring them to a shrine. The target field specifies the item type, and count indicates the number of items required.
+
+**Purification**: In the purification objective, players need to defeat a certain number of specified mobs. The target field identifies the entity type, and count represents the number of entities to defeat.
+
+**Meditation**: Have players meditate at a shrine for the specified duration. The count field indicates the time (in seconds) the player needs to meditate.
 
 # Ritual Conditions
-init
+Feel free to suggest more conditions in our Discord!
+Condition | Description | Possible Inputs
+-- | -- | --
+Time | Specifies the time of day for the ritual. | "DAY", "NIGHT"
+Biome | Indicates the biome in which to perform the ritual. | Names of biomes (e.g., "FOREST", "DESERT")
+Weather | Requires specific weather conditions. | "CLEAR", "RAIN", "THUNDER"
+Moon Phase | Specifies the required phase of the moon. | "FULL_MOON", "WANING_GIBBOUS", "LAST_QUARTER", "WANING_CRESCENT", "NEW_MOON", "WAXING_CRESCENT", "FIRST_QUARTER", "WAXING_GIBBOUS"
+Min Altitude | The minimum altitude for the ritual location. | Numeric value (e.g., 64)
+Min Experience | The minimum experience level of the player. | Numeric value (e.g., 15)
+Min Health | The minimum health the player must have. | Numeric value (0.0 to 20.0)
+Min Hunger | The minimum hunger level the player must maintain. | Numeric value (0 to 20)
