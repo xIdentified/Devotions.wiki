@@ -47,12 +47,11 @@ Currently, the 3 objective types are PURIFICATION, MEDITATION, and GATHERING. Pu
 
 # Ritual Objectives
 These are the current ritual objectives, more may be added over time. </br>
-
-**Gathering**: This objective requires players to collect specific items and bring them to a shrine. The target field specifies the item type, and count indicates the number of items required.
-
-**Purification**: In the purification objective, players need to defeat a certain number of specified mobs. The target field identifies the entity type, and count represents the number of entities to defeat.
-
-**Meditation**: Have players meditate at a shrine for the specified duration. The count field indicates the time (in seconds) the player needs to meditate.
+Objective | Description
+-- | --
+**Gathering** | Collect specific items and bring them to a shrine. The target field specifies the item type, and count indicates the number of items required.
+**Purification** | Defeat a certain number of specified mobs. The target field identifies the entity type, and count represents the number of entities to defeat.
+**Meditation** | Meditate at a shrine for the specified duration. The count field indicates the time (in seconds) the player needs to meditate.
 
 # Ritual Conditions
 Feel free to suggest more conditions in our Discord!
