@@ -28,7 +28,14 @@ The rituals listed in your deity configuration should also be set up in your `ri
       - "effect give @p minecraft:strength 60 1"
 ```
 
-Currently, the 3 objective types are PURIFICATION, MEDITATION, and GATHERING. Purification is killing mobs near the shrine, meditation is sitting in the same spot for the specified time, and gathering is collecting items and returning them to the shrine. Below is how all objectives are formatted:
+# Ritual Objectives
+These are the current ritual objectives, more may be added over time. </br>
+Objective | Description
+-- | --
+**Gathering** | Collect specific items and bring them to a shrine. The target field specifies the item type, and count indicates the number of items required.
+**Purification** | Defeat a certain number of specified mobs. The target field identifies the entity type, and count represents the number of entities to defeat.
+**Meditation** | Meditate at a shrine for the specified duration. The count field indicates the time (in seconds) the player needs to meditate.
+
 ```
     objectives:
       - type: "PURIFICATION"
@@ -44,14 +51,6 @@ Currently, the 3 objective types are PURIFICATION, MEDITATION, and GATHERING. Pu
         target: "WHEAT"
         count: 20
 ```
-
-# Ritual Objectives
-These are the current ritual objectives, more may be added over time. </br>
-Objective | Description
--- | --
-**Gathering** | Collect specific items and bring them to a shrine. The target field specifies the item type, and count indicates the number of items required.
-**Purification** | Defeat a certain number of specified mobs. The target field identifies the entity type, and count represents the number of entities to defeat.
-**Meditation** | Meditate at a shrine for the specified duration. The count field indicates the time (in seconds) the player needs to meditate.
 
 # Ritual Conditions
 Feel free to suggest more conditions in our Discord!
