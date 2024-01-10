@@ -12,3 +12,11 @@ offerings:
 ```
 
 In this example, offering a Gold Ingot to Baphomet grants 5 favor, while a Nether Star is much more valuable, granting 50 favor. Try to make sure your favor amounts are fair.
+
+# Command Execution on Acceptance
+You can optionally run a list of commands when an offering is accepted like so:
+```
+    offerings:
+      - "VANILLA:GOLD_INGOT:5:command1;command2" # TYPE:ITEM:FAVOR:COMMANDS
+      - "VANILLA:NETHER_STAR:50:give {player} diamond 5;say Thanks for the offering!"
+```
