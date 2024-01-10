@@ -56,6 +56,7 @@ Objective | Description
 Feel free to suggest more conditions in our Discord!
 Condition | Description | Possible Inputs
 -- | -- | --
+Expression | Uses PlaceholderAPI to create custom JavaScript conditions. | JavaScript expressions using PlaceholderAPI placeholders
 Time | Specifies the time of day for the ritual. | "DAY", "NIGHT"
 Biome | Indicates the biome in which to perform the ritual. | Names of biomes (e.g., "FOREST", "DESERT")
 Weather | Requires specific weather conditions. | "CLEAR", "RAIN", "THUNDER"
@@ -64,3 +65,21 @@ Min Altitude | The minimum altitude for the ritual location. | Numeric value (e.
 Min Experience | The minimum experience level of the player. | Numeric value (e.g., 15)
 Min Health | The minimum health the player must have. | Numeric value (0.0 to 20.0)
 Min Hunger | The minimum hunger level the player must maintain. | Numeric value (0 to 20)
+
+# Using Expressions as Condition
+The Expression condition allows admins to define custom conditions for rituals using the JavaScript PlaceholderAPI expansion. This allows for more unique conditional requirements for rituals to begin.
+
+**How to Use:**
+- Write a JavaScript expression that returns true or false.
+- Use PlaceholderAPI placeholders within the expression for dynamic values.
+- Place the expression in the conditions.expression field in your ritual configuration.
+
+**Example** <br>
+To require a player to be at least level 20 in MMOCore for a ritual, use the following condition in your rituals.yml:
+
+```
+conditions:
+  expression: "parseInt('%mmocore_level%') > 20"
+```
+
+In this example, %mmocore_level% is replaced by the player's level from MMOCore, and the JavaScript parseInt function ensures the value is treated as an integer for comparison.
