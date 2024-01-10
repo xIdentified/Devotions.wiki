@@ -79,7 +79,7 @@ To require a player to be at least level 20 in MMOCore for a ritual, use the fol
 
 ```
 conditions:
-  expression: "parseInt('%mmocore_level%') > 20"
+  expression: "%mmocore_level% > 20"
 ```
 
 In this example, %mmocore_level% is replaced by the player's level from MMOCore, and the JavaScript parseInt function ensures the value is treated as an integer for comparison.
