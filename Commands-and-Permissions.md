@@ -17,3 +17,4 @@
 - `devotions.admin` - default op
 - `devotions.shrine.list` - default op
 - `devotions.shrine.set` - default everyone
+- `devotions.select` - default everyone, allows /deity select
